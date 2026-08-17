@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mon Portfolio</title>
+
+<style>
+:root{
+ --c:#8B5CF6;
+ --f:#FFF8FC;
+ --t:#292235;
+}
+.dark{--f:#17141C;--t:#F8F5FA}
+
+*{box-sizing:border-box;scroll-behavior:smooth}
+
+body{
+ margin:0;
+ font-family:Arial,sans-serif;
+ background:var(--f);
+ color:var(--t);
+ text-align:center;
+ transition:.4s;
+}
+
+/* Fleurs décoratives */
+.flower{
+ position:fixed;
+ font-size:35px;
+ opacity:.35;
+ z-index:-1;
+ animation:flotter 5s infinite ease-in-out;
+}
+.f1{top:15%;left:5%}
+.f2{top:40%;right:5%;animation-delay:1s}
+.f3{bottom:10%;left:10%;animation-delay:2s}
+.f4{bottom:20%;right:12%;animation-delay:3s}
+
+@keyframes flotter{
+ 50%{transform:translateY(-15px) rotate(10deg)}
+}
+
+/* Menu */
+header{
+ padding:18px;
+ background:var(--c);
+ color:white;
+ position:sticky;
+ top:0;
+ z-index:10;
+ box-shadow:0 3px 15px #0002;
+}
+
+nav{margin:10px}
+
+nav a{
+ color:white;
+ text-decoration:none;
+ margin:5px;
+}
+
+button,select{
+ padding:8px 12px;
+ border:0;
+ border-radius:20px;
+ cursor:pointer;
+ margin:4px;
+}
+
+/* Accueil */
+section{padding:60px 15px}
+
+img{
+ width:150px;
+ height:150px;
+ border-radius:50%;
+ object-fit:cover;
+ border:5px solid var(--c);
+ box-shadow:0 5px 20px #0002;
+}
+
+h1,h2{color:var(--c)}
+
+h1{font-size:40px}
+
+.intro{
+ max-width:600px;
+ margin:auto;
+ line-height:1.7;
+}
+
+/* Cartes */
+.card{
+ display:inline-block;
+ width:220px;
+ margin:10px;
+ padding:25px;
+ border-radius:20px;
+ background:var(--f);
+ box-shadow:0 5px 20px #0002;
+ transition:.3s;
+}
+
+.card:hover{
+ transform:translateY(-8px);
+}
+
+/* Bouton */
+.btn{
+ display:inline-block;
+ margin:15px;
+ padding:12px 22px;
+ background:var(--c);
+ color:white;
+ border-radius:25px;
+ text-decoration:none;
+}
+
+/* Pied de page */
+footer{
+ padding:25px;
+ background:var(--c);
+ color:white;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Fleurs -->
+<div class="flower f1">🌸</div>
+<div class="flower f2">🌺</div>
+<div class="flower f3">🌷</div>
+<div class="flower f4">🌼</div>
+
+<header>
+
+<h1 id="titre">Mon Portfolio</h1>
+
+<nav>
+<a href="#accueil">Accueil</a>
+<a href="#apropos">À propos</a>
+<a href="#competences">Compétences</a>
+<a href="#diplomes">Diplômes</a>
+<a href="#certificats">Certificats</a>
+<a href="#projets">Projets</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<button onclick="mode()">🌙</button>
+
+<select onchange="langue(this.value)">
+<option value="fr">🇫🇷 Français</option>
+<option value="en">🇬🇧 English</option>
+<option value="de">🇩🇪 Deutsch</option>
+<option value="es">🇪🇸 Español</option>
+</select>
+
+</header>
+
+<!-- Accueil -->
+<section id="accueil">
+
+<img src="MPP.jpg" alt="ma photo">
+
+<h2 id="nom">Bonjour, je suis FOSTA FRANCELLE </h2>
+
+<p class="intro" id="intro">
+étudiante en informatique passionnée par
+le développement web et les nouvelles technologies.
+</p>
+
+<a class="btn" href="#projets">🌸 Découvrir mes projets</a>
+
+</section>
+
+<!-- À propos -->
+<section id="apropos">
+
+<h2 id="about">🌷 À propos de moi</h2>
+
+<p>
+Je suis étudiante en informatique.
+J'aime apprendre, programmer et créer
+des solutions numériques utiles.
+</p>
+
+</section>
+
+<!-- Compétences -->
+<section id="competences">
+
+<h2 id="skill">🌸 Mes compétences</h2>
+
+<div class="card">💻 HTML & CSS</div>
+<div class="card">⚙️ JavaScript</div>
+<div class="card">🐍 Python</div>
+<div class="card">🧠 Algorithmique</div>
+
+</section>
+
+<!-- Diplômes -->
+<section id="diplomes">
+
+<h2 id="degree">🎓 Mes diplômes</h2>
+
+<div class="card">
+🎓 Baccalauréat
+</div>
+
+<div class="card">
+🎓 Formation en informatique
+</div>
+
+</section>
+
+<!-- Certificats -->
+<section id="certificats">
+
+<h2 id="certificate">📜 Mes certificats</h2>
+
+<div class="card">
+📜 Certificat de meilleur joueuse de la saison sportive 2022/2023
+</div>
+
+</section>
+
+<!-- Projets -->
+<section id="projets">
+
+<h2 id="project">🌺 Mes projets</h2>
+
+<div class="card">
+<h3>Francelle</h3>
+<p>
+Plateforme numérique destinée au transfert
+des dossiers scolaires.
+</p>
+</div>
+
+<div class="card">
+<h3>🌐 Site Web</h3>
+<p>
+Création d'un site web moderne
+et interactif.
+</p>
+</div>
+
+</section>
+
+<!-- Contact -->
+<section id="contact">
+
+<h2 id="contactTitle">💌 Contact</h2>
+
+<p>📧 fostamagouofrancellemaiva@email.com</p>
+<p>📱 +237 659632173</p>
+
+</section>
+
+<footer>
+🌸 © 2026 Mon Portfolio 🌸
+</footer>
+
+<script>
+
+function mode(){
+ document.body.classList.toggle("dark");
+}
+
+const T={
+fr:["Mon Portfolio","Bonjour, je suis FOSTA FRANCELLE",
+"Étudiant(e) en informatique passionnée par le développement web et les nouvelles technologies.",
+"🌷 À propos de moi","🌸 Mes compétences","🎓 Mes diplômes",
+"📜 Mes certificats","🌺 Mes projets","💌 Contact"],
+
+en:["My Portfolio","Hello, I AM FOSTA FRANCELLE",
+"Computer science student passionate about web development and new technologies.",
+"🌷 About me","🌸 My skills","🎓 My degrees",
+"📜 My certificates","🌺 My projects","💌 Contact"],
+
+de:["Mein Portfolio","Hallo, ich bin FOSTA FRANCELLE",
+"Informatikstudent(in) mit Leidenschaft für Webentwicklung und neue Technologien.",
+"🌷 Über mich","🌸 Meine Fähigkeiten","🎓 Meine Abschlüsse",
+"📜 Meine Zertifikate","🌺 Meine Projekte","💌 Kontakt"],
+
+es:["Mi Portafolio","Hola, soy FOSTA FRANCELLE",
+"Estudiante de informática apasionado(a) por el desarrollo web y las nuevas tecnologías.",
+"🌷 Sobre mí","🌸 Mis habilidades","🎓 Mis diplomas",
+"📜 Mis certificados","🌺 Mis proyectos","💌 Contacto"]
+};
+
+function langue(l){
+ let x=T[l];
+
+ ["titre","nom","intro","about","skill",
+ "degree","certificate","project","contactTitle"]
+ .forEach((id,i)=>{
+   document.getElementById(id).innerHTML=x[i];
+ });
+}
+
+</script>
+
+</body>
+</html>

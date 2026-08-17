@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="fr">
+    <head>
+        <meta charset="utf-8">
+     <meta name ="viewport" content="width=device-width,intial-scale=1.0">
+        <title>FRANCELLE-Transfère des dossiers scolaires</title>
+        <style>
+            *{margin: 0;
+            padding: 0;
+        box-sizing: border-box;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;}
+    body{background: #f2f6ff;
+    color:#222;}
+    /* BARRE DE NAVIGATION*/ header{background: #123c69;
+    color:white;
+padding: 15 px 40px;
+display: flex;justify-content:space-between ; align-items: center;position: sticky;top:0;z-index: 1000;}
+.logo{font-size: 28px;font-weight: bold;}
+nav a{color: white;text-decoration: none;margin-left: 20px;font-weight: bold;} 
+nav a:hover{color: #ffd166;}
+/*ACCUEIL*/.hero{min-height: 500px;
+display: flex;
+justify-content: center;
+align-items: center;
+text-align: center;
+padding: 40px20px;
+background: linear-gradient(135deg,#123c69,#1d70a2,#2a9d8f);color-scheme: white;}
+.hero h1{font-size: 55px;
+margin-bottom: 15px;
+animation: apparition 5s ease;}
+.hero p{
+    font-size: 20px;
+max-width: 700px;
+margin: auto;
+line-height: 1.6;}
+.btn{display: inline-block;margin-top: 25px;
+padding: 14px 25px;
+background: #ffd166;
+color: #222;
+border: none;
+border-radius: 8px;
+text-decoration: none;
+font-weight: bold;
+cursor:pointer}
+{
+    .btn:hover{
+        background: white;
+        transform: scale(1.05);
+    }
+    /*SECTIONS*/
+    section{
+        padding: 60px 20px; }
+        .titre section{
+            text-align: center;
+            margin-bottom: 35px;
+            color: #123c69;
+            font-size: 32px; }
+            /*CARTES*/
+            .CARDS{
+                display: grid;
+                grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+                gap: 20px;
+            }
+            .card{
+                background: white;
+                padding: 25px;
+                border-radius: 12px;
+                box-shadow: 0 5px 20px rgba(0 ,0,0,0.1);
+                text-align: center;
+                transition: 0,3;
+}
+.card:hover{ transform: translatey(-8px);}
+.card h3{
+    color: #123c69;
+    margin-bottom: 10px;
+}
+.icon{fond-size :45px;
+margin-bottom:15px;}
+/*FORMULAIRE*/
+.formulaire{background:white;
+padding: 30px;
+border-radius: 12px;
+box-shadow: 0 5px 20px rgba(0 ,0,0,0.1);}
+.form-group{
+    margin-bottom: 18px;
+}
+label{display: block;
+margin-bottom: 7px;
+fond-weight:bold;}
+input,
+select
+textearea{
+    width: 100%;
+    padding: 12px;
+    border-radius: 7px;font-size: 16px;
+}
+Dr textarea{height: 100px;
+resize: vertical;}
+.formulaire button{width: 100%;}
+/*STATUT*/
+#MESSAGE{
+    display:none;
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 8px;
+    background: #d8f3dc;
+    color: #1b4332;text-align: center;
+    font-weight: bold;
+}
+/*ETAPES*/
+.STEPS{
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+.STEP{
+    flex: 1;
+    min-width: 200px;
+    background: white;
+    padding: 25px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: o 5px rgba(0,0,0, 0.08);
+}
+.numero{
+    width: 45px;
+    height: 45px;
+    background: #123c69;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto auto 15px;
+    font-weight: bold;
+}
+/*PIED DE PAGE*/
+footer{background: #123c69;
+color: white;
+text-align: center;
+padding: 25px;
+margin-top: 30px;}
+/*ANIMATION*/@keyframes apparition{form{opacity: 0;
+transform: translateY(-30px);}
+to 
+opacity:1;
+transform:translateY(0);}}
+/*RESPOSIVE*/
+@media(max-width:700px){header{
+flex-direction: column;
+gap: 15px;
+padding: 15px;}
+nav a {margin: 5px;font-size: 14px;}
+.hero h1{font-size: 40px;}}_
+
+        </style>
+    </head>
+    <body>
+        <!--MENU-->
+        <header>
+            <div class="logo">FRANCELLE 
+                </div>
+                <nav>
+                    <a href="#accueil">Accueil</a>
+                    <a href="#services">Services</a>
+                    <a href="#transfert">Transfert</a>
+                    <a href="#apropos">à propos</a> 
+                    </nav>
+                    </header>
+                    <!--ACCUEIL-->
+                    <section class="hero"id="Accueil">
+                        <div>
+                            <h1> FRANCELLE</h1>
+                            <P> Platforme numerique de gestion et de Transfère des dossiers scolaires entre etablissements</P>
+                            <a href="#transfert"class="btn"> commencer un transfert</a> 
+                            </div> </section>
+                            <--SERVICES-->
+                            <section id="services">
+                                <div class="container">
+                                    <h2 class="titre section "> NOS SERVICES>
+                                        </h2>
+                                        <div class="card"> 
+                                            <div class="icon"</div><h3>dossier scolaires</h3>
+                                        <p>gestion des informations et documents de l'élève</p>        
+                                        </h2></div> 
+                                        <div class="card">
+                                            <div class="icon"> </div> 
+                                         <h3>Transfert</h3>
+                                         <p>demande de Transfère d'un etablissement vers un autre </p> </div>
+                                         <d class="card"> 
+                                            <div class="icon"
+                                            </d> 
+                                            <h3>RESULTATS</h3>
+                                            <P> CONSULTATION DES RESULTATS ET DES INFORMATIONS ACADEMIQUES </P> 
+                                            <div class="icon"></div> 
+                                            <h3>Sécurité</h3>
+                                            <p> protection des information scolaires via un systeme securisé</p> </div> </div></div> </section>
+                                            <--ETAPES-->
+                                            <section>
+                                                <div class="container">
+                                                    <h2 class="titre-section">
+                                                        comment fonctionne FRANCELLE</h2>
+                                                        <div class="steps">
+                                                            <div class="step">
+                                                                <div class="numero">1 </div>
+                                                            <h3>identification</h3>
+                                                            <p>l'utilisateur reseigneles information de l'élève.</p>
+                                                        </div>
+                                                        <div class="step>"
+                                                            <div class="numero"2 </div>
+                                                                <h3>demande</h3>
+                                                                <p> une demande de transfert est créée.</p> </div>
+                                                                <div class="step">
+                                                                    <div class = "numero"> 3</div>
+                                                                    <h3 > vérification </h3> 
+                                                                    <p> les etablissements concerné vérifient la demande.</p>
+                                                                    </div>
+                                                                    <div class="step">
+                                                                        <div class="numero">4</div>
+                                                                        <h3>Tranferè </h3>
+                                                                        <p> le dossier est transféré après autorisation.</p>
+                                                                    </div>
+                                                                    </div> </div></section>
+                                                                    <--FORMULAIRE DE TRANSFERT-->  
+    </body>
+</html>

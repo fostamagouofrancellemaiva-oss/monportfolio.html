@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mon Portfolio</title>
+
+<style>
+:root{
+ --c:#2563EB;
+ --f:#F4F8FF;
+ --t:#172033;
+}
+.dark{
+ --f:#0F172A;
+ --t:#F8FAFC;
+}
+
+*{
+ box-sizing:border-box;
+ scroll-behavior:smooth;
+}
+
+body{
+ margin:0;
+ font-family:Arial,sans-serif;
+ background:var(--f);
+ color:var(--t);
+ text-align:center;
+ transition:.4s;
+}
+
+/* Fleurs */
+.flower{
+ position:fixed;
+ font-size:32px;
+ opacity:.25;
+ z-index:-1;
+ animation:float 5s infinite ease-in-out;
+}
+
+.f1{top:15%;left:4%}
+.f2{top:45%;right:4%}
+.f3{bottom:12%;left:8%}
+.f4{bottom:20%;right:10%}
+
+@keyframes float{
+ 50%{transform:translateY(-15px) rotate(10deg)}
+}
+
+/* MENU */
+header{
+ padding:18px;
+ background:var(--c);
+ color:white;
+ position:sticky;
+ top:0;
+ z-index:10;
+ box-shadow:0 4px 20px #0002;
+}
+
+header h1{
+ color:white;
+}
+
+nav{
+ margin:12px;
+}
+
+nav a{
+ color:white;
+ text-decoration:none;
+ margin:6px;
+ font-size:14px;
+}
+
+button,select{
+ padding:9px 13px;
+ border:0;
+ border-radius:20px;
+ cursor:pointer;
+ margin:4px;
+}
+
+button{
+ background:white;
+ color:var(--c);
+}
+
+/* SECTIONS */
+section{
+ padding:65px 15px;
+ max-width:1100px;
+ margin:auto;
+}
+
+h2{
+ color:var(--c);
+ margin-bottom:25px;
+}
+
+/* PHOTO */
+.photo{
+ width:155px;
+ height:155px;
+ border-radius:50%;
+ object-fit:cover;
+ border:5px solid var(--c);
+ box-shadow:0 8px 30px #0003;
+}
+
+.intro{
+ max-width:650px;
+ margin:auto;
+ line-height:1.8;
+}
+
+/* BOUTON */
+.btn{
+ display:inline-block;
+ margin:20px;
+ padding:12px 25px;
+ background:var(--c);
+ color:white;
+ border-radius:25px;
+ text-decoration:none;
+}
+
+/* CARTES */
+.card{
+ display:inline-block;
+ vertical-align:top;
+ width:220px;
+ min-height:100px;
+ margin:10px;
+ padding:25px;
+ border-radius:20px;
+ background:#FFFFFF22;
+ backdrop-filter:blur(10px);
+ box-shadow:0 8px 25px #0002;
+ transition:.3s;
+}
+
+.card:hover{
+ transform:translateY(-8px);
+ box-shadow:0 12px 30px #0003;
+}
+
+/* AVIS */
+#avis{
+ background:linear-gradient(135deg,#2563EB11,#FFFFFF22);
+ border-radius:30px;
+}
+
+.form{
+ max-width:500px;
+ margin:auto;
+}
+
+input,textarea{
+ width:90%;
+ padding:12px;
+ margin:7px;
+ border:1px solid #CBD5E1;
+ border-radius:12px;
+ font-family:Arial;
+}
+
+textarea{
+ height:100px;
+ resize:none;
+}
+
+.avis{
+ max-width:600px;
+ margin:15px auto;
+ padding:18px;
+ text-align:left;
+ border-radius:18px;
+ background:#FFFFFF33;
+ box-shadow:0 5px 20px #0002;
+}
+
+.avis strong{
+ color:var(--c);
+}
+
+.etoiles{
+ color:#2563EB;
+ font-size:20px;
+}
+
+/* FOOTER */
+footer{
+ padding:25px;
+ background:var(--c);
+ color:white;
+ margin-top:30px;
+}
+
+/* MOBILE */
+@media(max-width:700px){
+ nav a{
+  display:inline-block;
+  margin:4px;
+ }
+
+ .card{
+  width:90%;
+ }
+
+ h1{
+  font-size:30px;
+ }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Fleurs -->
+<div class="flower f1">🌸</div>
+<div class="flower f2">🌺</div>
+<div class="flower f3">🌷</div>
+<div class="flower f4">🌼</div>
+
+<header>
+
+<h1 id="titre">Mon Portfolio</h1>
+
+<nav>
+<a href="#accueil">Accueil</a>
+<a href="#apropos">À propos</a>
+<a href="#competences">Compétences</a>
+<a href="#diplomes">Diplômes</a>
+<a href="#certificats">Certificats</a>
+<a href="#projets">Projets</a>
+<a href="#avis">Avis</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<button onclick="mode()">🌙</button>
+
+<select onchange="langue(this.value)">
+<option value="fr">🇫🇷 Français</option>
+<option value="en">🇬🇧 English</option>
+<option value="de">🇩🇪 Deutsch</option>
+<option value="es">🇪🇸 Español</option>
+</select>
+
+</header>
+
+
+<!-- ACCUEIL -->
+<section id="accueil">
+
+<img src="MPP.jpg" alt="Ma photo" class="photo">
+
+<h2 id="nom">Bonjour, je suis FOSTA FRANCELLE</h2>
+
+<p class="intro" id="intro">
+Étudiante en informatique passionnée par le développement
+web et les nouvelles technologies.
+</p>
+
+<a class="btn" href="#projets">
+🌸 Découvrir mes projets
+</a>
+
+</section>
+
+
+<!-- À PROPOS -->
+<section id="apropos">
+
+<h2 id="about">🌷 À propos de moi</h2>
+
+<p>
+Je suis étudiante en informatique.
+J'aime apprendre, programmer et créer
+des solutions numériques utiles.
+</p>
+
+</section>
+
+
+<!-- COMPÉTENCES -->
+<section id="competences">
+
+<h2 id="skill">🌸 Mes compétences</h2>
+
+<div class="card">💻 HTML & CSS</div>
+<div class="card">⚙️ JavaScript</div>
+<div class="card">🐍 Python</div>
+<div class="card">🧠 Algorithmique</div>
+
+</section>
+
+
+<!-- DIPLÔMES -->
+<section id="diplomes">
+
+<h2 id="degree">🎓 Mes diplômes</h2>
+
+<div class="card">🎓 Baccalauréat</div>
+<div class="card">🎓 Formation en informatique</div>
+
+</section>
+
+
+<!-- CERTIFICATS -->
+<section id="certificats">
+
+<h2 id="certificate">📜 Mes certificats</h2>
+
+<div class="card">📜 Certificat HTML/CSS</div>
+<div class="card">📜 Certificat Python</div>
+
+</section>
+
+
+<!-- PROJETS -->
+<section id="projets">
+
+<h2 id="project">🌺 Mes projets</h2>
+
+<div class="card">
+<h3>Francelle</h3>
+<p>
+Plateforme numérique destinée au transfert
+des dossiers scolaires.
+</p>
+</div>
+
+<div class="card">
+<h3>🌐 Site Web</h3>
+<p>
+Création d'un site web moderne
+et interactif.
+</p>
+</div>
+
+</section>
+
+
+<!-- AVIS -->
+<section id="avis">
+
+<h2>💬 Avis des visiteurs</h2>
+
+<p>
+Vous avez visité mon portfolio ?
+Laissez-moi votre avis !
+</p>
+
+<div class="form">
+
+<input id="nomAvis"
+placeholder="Votre nom">
+
+<textarea id="messageAvis"
+placeholder="Écrivez votre avis..."></textarea>
+
+<br>
+
+<button onclick="ajouterAvis()">
+💬 Publier mon avis
+</button>
+
+</div>
+
+<div id="listeAvis"></div>
+
+</section>
+
+
+<!-- CONTACT -->
+<section id="contact">
+
+<h2 id="contactTitle">💌 Contact</h2>
+
+<p>📧 fostamagouofrancellemaiva@email.com</p>
+<p>📱 +237 659632173</p>
+
+</section>
+
+
+<footer>
+🌸 © 2026 Mon Portfolio 🌸
+</footer>
+
+
+<script>
+
+/* MODE SOMBRE */
+function mode(){
+ document.body.classList.toggle("dark");
+}
+
+
+/* AVIS */
+function ajouterAvis(){
+
+ let nom=document.getElementById("nomAvis").value.trim();
+ let message=document.getElementById("messageAvis").value.trim();
+
+ if(!nom || !message){
+  alert("Veuillez remplir les deux champs.");
+  return;
+ }
+
+ let avis={
+  nom:nom,
+  message:message
+ };
+
+ let avisExistants=
+ JSON.parse(localStorage.getItem("avis")) || [];
+
+ avisExistants.push(avis);
+
+ localStorage.setItem(
+  "avis",
+  JSON.stringify(avisExistants)
+ );
+
+ document.getElementById("nomAvis").value="";
+ document.getElementById("messageAvis").value="";
+
+ afficherAvis();
+}
+
+
+/* AFFICHER LES AVIS */
+function afficherAvis(){
+
+ let liste=document.getElementById("listeAvis");
+
+ liste.innerHTML="";
+
+ let avis=
+ JSON.parse(localStorage.getItem("avis")) || [];
+
+ avis.forEach(function(a){
+
+  liste.innerHTML+=`
+  <div class="avis">
+  <strong>👤 ${a.nom}</strong>
+  <div class="etoiles">★★★★★</div>
+  <p>${a.message}</p>
+  </div>
+  `;
+ });
+}
+
+
+/* AFFICHER LES AVIS AU CHARGEMENT */
+afficherAvis();
+
+
+/* LANGUES */
+const T={
+
+fr:[
+"Mon Portfolio",
+"Bonjour, je suis FOSTA FRANCELLE",
+"Étudiante en informatique passionnée par le développement web et les nouvelles technologies.",
+"🌷 À propos de moi",
+"🌸 Mes compétences",
+"🎓 Mes diplômes",
+"📜 Mes certificats",
+"🌺 Mes projets",
+"💌 Contact"
+],
+
+en:[
+"My Portfolio",
+"Hello, I am FOSTA FRANCELLE",
+"Computer science student passionate about web development and new technologies.",
+"🌷 About me",
+"🌸 My skills",
+"🎓 My degrees",
+"📜 My certificates",
+"🌺 My projects",
+"💌 Contact"
+],
+
+de:[
+"Mein Portfolio",
+"Hallo, ich bin FOSTA FRANCELLE",
+"Informatikstudentin mit Leidenschaft für Webentwicklung und neue Technologien.",
+"🌷 Über mich",
+"🌸 Meine Fähigkeiten",
+"🎓 Meine Abschlüsse",
+"📜 Meine Zertifikate",
+"🌺 Meine Projekte",
+"💌 Kontakt"
+],
+
+es:[
+"Mi Portafolio",
+"Hola, soy FOSTA FRANCELLE",
+"Estudiante de informática apasionada por el desarrollo web y las nuevas tecnologías.",
+"🌷 Sobre mí",
+"🌸 Mis habilidades",
+"🎓 Mis diplomas",
+"📜 Mis certificados",
+"🌺 Mis proyectos",
+"💌 Contacto"
+]
+
+};
+
+function langue(l){
+
+ let x=T[l];
+
+ [
+ "titre",
+ "nom",
+ "intro",
+ "about",
+ "skill",
+ "degree",
+ "certificate",
+ "project",
+ "contactTitle"
+ ]
+
+ .forEach((id,i)=>{
+  document.getElementById(id).innerHTML=x[i];
+ });
+
+}
+
+</script>
+
+</body>
+</html>
